@@ -8,7 +8,7 @@ image:
   url: "https://images.pexels.com/photos/7693240/pexels-photo-7693240.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2](https://img.cambodianess.com/uploads/article/12-2026/1796121143.jpg"
   alt: "xx"
 tags: [""]
-pubDate: 'Dec 1, 2026'
+pubDate: 'Dec 01, 2026'
 likes: '0'
 comments: '0'
 ---
